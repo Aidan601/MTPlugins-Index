@@ -269,6 +269,29 @@
           "sha256": "d5f42ef1b06caa50e7a4fdca05c4696c652ba50af064a17e6a724196c2c15a14"
         }
       ]
+    },
+    {
+      "name": "DebrisSpawner",
+      "displayName": "Debris Spawner",
+      "author": "ABO3TBIl",
+      "version": "1.3.0",
+      "description": "Spawn complete zombie debris, doors, window barriers, traversals, and spawners in one click.",
+      "changes": "Initial release.",
+      "apps": [
+        "radiant"
+      ],
+      "apiVersion": 1,
+      "url": "https://github.com/ABO3TBIl/DebrisSpawner",
+      "source": {
+        "repo": "https://github.com/ABO3TBIl/DebrisSpawner",
+        "commit": "28110f80ae2af035a8c259a82d3dc9710adfbf87"
+      },
+      "files": [
+        {
+          "path": "DebrisSpawner.dll",
+          "sha256": "eec77622ab9463349bb261753c73b09d7d77793c60b730302be5ab732c4f3273"
+        }
+      ]
     }
   ]
 }
