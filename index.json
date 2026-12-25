@@ -292,6 +292,44 @@
           "sha256": "eec77622ab9463349bb261753c73b09d7d77793c60b730302be5ab732c4f3273"
         }
       ]
+    },
+    {
+      "name": "RadiantNotes",
+      "displayName": "Radiant Notes",
+      "author": "dobby",
+      "version": "1.2.1",
+      "description": "Leave development notes in your map: attach them to entities or place them on their own, and see them as labels in the 3D and 2D views. Notes are saved in the map as KVPs.",
+      "changes": "Initial release.",
+      "apps": [
+        "radiant"
+      ],
+      "apiVersion": 1,
+      "files": [
+        {
+          "path": "MTPlugins-LICENSE",
+          "sha256": "59ea543e506e8a1884d0d630a0c4788cd66b8fd84092e1a3cab0c34f6b2ccf2b"
+        },
+        {
+          "path": "RadiantNotes.dll",
+          "sha256": "8824b194bcf1a0e01a6bb503bd9263f576cdcee856e3e4b7cff4cc72fd44ac74"
+        },
+        {
+          "path": "icons/gizmo_off.png",
+          "sha256": "71e8cb190d9d563a05cfe208379b4d2ef0392a7985006e61ad0af2c1229f478c"
+        },
+        {
+          "path": "icons/gizmo_off_disabled.png",
+          "sha256": "96d7564f3df6a5a4d61207dbbe62acd4ca886757eb10634f4503e489d38417e7"
+        },
+        {
+          "path": "icons/gizmo_on.png",
+          "sha256": "64906a67ba2439890157b9ec50a44730455844333c1981b4e0f82134f9926c39"
+        },
+        {
+          "path": "icons/gizmo_on_disabled.png",
+          "sha256": "d80619ddbca9cbc4c54be3d203391a214ec4349fab8f428f8da3edc2d6dda0ff"
+        }
+      ]
     }
   ]
 }
