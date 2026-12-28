@@ -107,9 +107,9 @@
       "name": "VisionEditor",
       "displayName": "Visual Editor",
       "author": "SaintVertigo",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "description": "Edit BO3 Bloom and Color LVI grades, author and export LUTs, and edit Vision Sets in Radiant. Live camera LUT preview requires MTPlugins 1.1.0+.",
-      "changes": "Rebuilt for the MTPlugins 1.1.0 LUT preview ABI; older hosts safely skip camera LUT preview.",
+      "changes": "Fixes a stutter in maps and prefabs with many world brushes.",
       "apps": [
         "radiant"
       ],
@@ -117,11 +117,11 @@
       "files": [
         {
           "path": "README.md",
-          "sha256": "a7e89fb86bbbc6fcdbbf233272c7f3bce82812b5c56a8e8628208186bec8d507"
+          "sha256": "97278eb6cbab64a5bfc90ab7ebe9ae1be0d90ab3c2e5c445859660a661026e3a"
         },
         {
           "path": "VisionEditor.dll",
-          "sha256": "fb94272702b1da72f06f34cbefa73d4cfb829174eae992166b20f1f1eb01ef7b"
+          "sha256": "0ca92fee23be3a09b07546ae2c1b7ddf9c95dde3fbe409740fcfe4acbbad0ca8"
         },
         {
           "path": "VisionEditor.ini",

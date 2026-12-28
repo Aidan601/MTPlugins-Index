@@ -2,13 +2,13 @@
 
 **By SaintVertigo**
 
-Visual Editor is a Radiant plugin for Call of Duty: Black Ops III. Version 1.0.2 rebuilds the plugin against the finalized MTPlugins camera LUT preview API so live camera LUT grading works with MTPlugins 1.1.0.
+Visual Editor is a Radiant plugin for Call of Duty: Black Ops III. Version 1.0.3 fixes a stutter in maps and prefabs with many world brushes. Version 1.0.2 rebuilt the plugin against the finalized MTPlugins camera LUT preview API so live camera LUT grading works with MTPlugins 1.1.0.
 
 ## Upgrade
 
-The plugin keeps the `VisionEditor` install identifier and `VisionEditor.dll` filename. MTPlugins recognizes v1.0.2 as an in-place update from v1.0.0 or v1.0.1, so it does not create a duplicate plugin. `VisionEditor.ini` is marked as a user configuration file; the plugin manager keeps an existing settings file when updating.
+The plugin keeps the `VisionEditor` install identifier and `VisionEditor.dll` filename. MTPlugins recognizes v1.0.3 as an in-place update from v1.0.0, v1.0.1 or v1.0.2, so it does not create a duplicate plugin. `VisionEditor.ini` is marked as a user configuration file; the plugin manager keeps an existing settings file when updating.
 
-MTPlugins 1.1.0 intentionally refuses the old v1.0.1 binary because its callback offsets do not match that host's table. Install Visual Editor 1.0.2 to use the camera LUT callbacks safely.
+MTPlugins 1.1.0 intentionally refuses the old v1.0.1 binary because its callback offsets do not match that host's table. Install Visual Editor 1.0.2 or later to use the camera LUT callbacks safely.
 
 ## Features
 
